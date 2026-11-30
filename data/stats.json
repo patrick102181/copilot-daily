@@ -1,6 +1,6 @@
 {
  "n": 20,
- "open": 1,
+ "open": 2,
  "win_rate": 45.0,
  "avg_r": 0.495,
  "total_r": 9.89,
@@ -112,5 +112,5 @@
   ]
  ],
  "reliable": false,
- "updated": 1796025288116
+ "updated": 1796073145035
 }
