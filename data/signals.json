@@ -689,7 +689,7 @@
    "risk": 0.0320144787349693,
    "hi": 0.9558,
    "lo": 0.9148,
-   "last_t": 1795968000000,
+   "last_t": 1795996800000,
    "risk_pct": 3.45,
    "risk_usdt": 34.54,
    "bias": "空",
@@ -700,9 +700,9 @@
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
    "status": "open",
-   "bars_held": 2,
-   "last_price": 0.9485,
-   "unrealized_r": -0.672,
+   "bars_held": 4,
+   "last_price": 0.9442,
+   "unrealized_r": -0.537,
    "locked_r": -1.0
   }
  ]
