@@ -1,32 +1,32 @@
 {
- "n": 20,
- "open": 2,
- "win_rate": 45.0,
- "avg_r": 0.495,
- "total_r": 9.89,
+ "n": 22,
+ "open": 0,
+ "win_rate": 40.9,
+ "avg_r": 0.354,
+ "total_r": 7.78,
  "avg_win_r": 2.156,
- "avg_loss_r": -0.864,
- "profit_factor": 2.04,
- "max_dd_r": 4.9,
+ "avg_loss_r": -0.894,
+ "profit_factor": 1.67,
+ "max_dd_r": 7.02,
  "max_r": 7.17,
- "worst_losing_streak": 4,
- "avg_hold_bars": 16.7,
+ "worst_losing_streak": 6,
+ "avg_hold_bars": 15.7,
  "by_setup": {
   "趨勢突破": {
-   "n": 20,
-   "win_rate": 45.0,
-   "avg_r": 0.495
+   "n": 22,
+   "win_rate": 40.9,
+   "avg_r": 0.354
   }
  },
  "by_side": {
   "short": {
-   "n": 20,
-   "win_rate": 45.0,
-   "avg_r": 0.495
+   "n": 22,
+   "win_rate": 40.9,
+   "avg_r": 0.354
   }
  },
  "by_result": {
-  "停損": 11,
+  "停損": 13,
   "移動停損出場": 9
  },
  "curve": [
@@ -109,8 +109,16 @@
   [
    1795665599999,
    9.894
+  ],
+  [
+   1796097599999,
+   8.836
+  ],
+  [
+   1796097599999,
+   7.78
   ]
  ],
  "reliable": false,
- "updated": 1796073145035
+ "updated": 1796140248478
 }
