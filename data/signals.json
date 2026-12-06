@@ -751,11 +751,11 @@
    "time": 1796371199999,
    "entry": 50624.86,
    "sl": 54427.13162403114,
-   "stop": 47478.18983387278,
+   "stop": 47283.7675098189,
    "risk": 3802.2716240311424,
    "hi": 52762.34,
    "lo": 40832.87,
-   "last_t": 1796544000000,
+   "last_t": 1796572800000,
    "risk_pct": 7.51,
    "risk_usdt": 75.11,
    "bias": "空",
@@ -766,10 +766,10 @@
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
    "status": "open",
-   "bars_held": 13,
-   "last_price": 44983.76,
-   "unrealized_r": 1.484,
-   "locked_r": 0.828
+   "bars_held": 15,
+   "last_price": 46689.63,
+   "unrealized_r": 1.035,
+   "locked_r": 0.879
   },
   {
    "id": "XRPUSDT-1796356800000",
@@ -818,7 +818,7 @@
    "risk": 4.735570331477173,
    "hi": 64.81,
    "lo": 52.0,
-   "last_t": 1796544000000,
+   "last_t": 1796558400000,
    "risk_pct": 7.62,
    "risk_usdt": 76.22,
    "bias": "空",
@@ -828,11 +828,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 10,
+   "status": "closed",
+   "bars_held": 11,
    "last_price": 60.0,
    "unrealized_r": 0.45,
-   "locked_r": 0.411
+   "locked_r": 0.411,
+   "result": "移動停損出場",
+   "r_gross": 0.411,
+   "r": 0.385,
+   "closed_time": 1796572799999,
+   "exit_price": 60.182533353890015
   },
   {
    "id": "BNBUSDT-1796400000000",
@@ -847,7 +852,7 @@
    "risk": 29.302244932306298,
    "hi": 501.48,
    "lo": 398.65,
-   "last_t": 1796544000000,
+   "last_t": 1796558400000,
    "risk_pct": 6.06,
    "risk_usdt": 60.65,
    "bias": "空",
@@ -857,11 +862,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 10,
+   "status": "closed",
+   "bars_held": 11,
    "last_price": 443.08,
    "unrealized_r": 1.367,
-   "locked_r": 1.001
+   "locked_r": 1.001,
+   "result": "移動停損出場",
+   "r_gross": 1.001,
+   "r": 0.968,
+   "closed_time": 1796572799999,
+   "exit_price": 453.8085611095644
   },
   {
    "id": "ETHUSDT-1796472000000",
@@ -876,7 +886,7 @@
    "risk": 135.73044488469418,
    "hi": 1422.73,
    "lo": 1243.2,
-   "last_t": 1796544000000,
+   "last_t": 1796558400000,
    "risk_pct": 10.54,
    "risk_usdt": 105.38,
    "bias": "空",
@@ -886,11 +896,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 5,
+   "status": "closed",
+   "bars_held": 6,
    "last_price": 1405.31,
    "unrealized_r": -0.864,
-   "locked_r": -1.0
+   "locked_r": -1.0,
+   "result": "停損",
+   "r_gross": -1.0,
+   "r": -1.019,
+   "closed_time": 1796572799999,
+   "exit_price": 1423.7904448846941
   },
   {
    "id": "DOGEUSDT-1796472000000",
@@ -905,7 +920,7 @@
    "risk": 0.004992834595529982,
    "hi": 0.04709,
    "lo": 0.04156,
-   "last_t": 1796544000000,
+   "last_t": 1796558400000,
    "risk_pct": 11.81,
    "risk_usdt": 118.06,
    "bias": "空",
@@ -915,11 +930,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 5,
+   "status": "closed",
+   "bars_held": 6,
    "last_price": 0.04687,
    "unrealized_r": -0.917,
-   "locked_r": -1.0
+   "locked_r": -1.0,
+   "result": "停損",
+   "r_gross": -1.0,
+   "r": -1.017,
+   "closed_time": 1796572799999,
+   "exit_price": 0.04728283459552998
   },
   {
    "id": "ARBUSDT-1796472000000",
