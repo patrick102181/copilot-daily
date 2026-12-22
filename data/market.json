@@ -1,99 +1,99 @@
 {
- "updated": 1797875388405,
+ "updated": 1797904987807,
  "symbols": [
   {
    "symbol": "BTCUSDT",
-   "price": 45162.0,
-   "change_24h": -2.59,
+   "price": 45047.52,
+   "change_24h": -3.0,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1793750399999,
    "above_ema200_4h": false,
-   "atr_pct": 2.04,
+   "atr_pct": 1.97,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "ETHUSDT",
-   "price": 1481.12,
-   "change_24h": -3.38,
+   "price": 1487.46,
+   "change_24h": -3.51,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1792972799999,
    "above_ema200_4h": false,
-   "atr_pct": 2.49,
+   "atr_pct": 2.36,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "SOLUSDT",
-   "price": 57.74,
-   "change_24h": -3.7,
+   "price": 58.03,
+   "change_24h": -2.47,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1793231999999,
    "above_ema200_4h": false,
-   "atr_pct": 2.14,
+   "atr_pct": 2.27,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "BNBUSDT",
-   "price": 440.76,
-   "change_24h": -2.04,
+   "price": 441.4,
+   "change_24h": -2.19,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1793663999999,
    "above_ema200_4h": false,
-   "atr_pct": 1.65,
+   "atr_pct": 1.61,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "XRPUSDT",
-   "price": 0.7493,
-   "change_24h": -3.97,
+   "price": 0.7544,
+   "change_24h": -3.07,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1792540799999,
    "above_ema200_4h": false,
-   "atr_pct": 1.96,
+   "atr_pct": 1.88,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "DOGEUSDT",
-   "price": 0.04778,
-   "change_24h": -2.89,
+   "price": 0.04777,
+   "change_24h": -2.19,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1792367999999,
    "above_ema200_4h": false,
-   "atr_pct": 2.29,
+   "atr_pct": 2.2,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   },
   {
    "symbol": "ARBUSDT",
-   "price": 0.10364,
-   "change_24h": -8.63,
+   "price": 0.1037,
+   "change_24h": -5.81,
    "bias": "空",
    "bias_raw": "空",
    "bias_since": 1793836799999,
    "above_ema200_4h": false,
-   "atr_pct": 2.94,
+   "atr_pct": 2.77,
    "status": "等待",
-   "bar_close": 1797868799999,
-   "source": "binance_futures"
+   "bar_close": 1797897599999,
+   "source": "binance_spot_vision"
   }
  ],
  "errors": [],
- "source_label": "合約",
+ "source_label": "現貨",
  "notional_usdt": 1000
 }
