@@ -1129,7 +1129,7 @@
    "risk": 74.32849377005776,
    "hi": 1508.49,
    "lo": 1446.31,
-   "last_t": 1797940800000,
+   "last_t": 1797969600000,
    "risk_pct": 5.12,
    "risk_usdt": 51.16,
    "bias": "空",
@@ -1139,11 +1139,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 2,
-   "last_price": 1476.02,
+   "status": "closed",
+   "bars_held": 4,
+   "last_price": 1482.52,
    "unrealized_r": -0.311,
-   "locked_r": -1.0
+   "locked_r": -1.0,
+   "result": "停損",
+   "r_gross": -1.0,
+   "r": -1.039,
+   "closed_time": 1797983999999,
+   "exit_price": 1527.2284937700579
   },
   {
    "id": "XRPUSDT-1797912000000",
@@ -1157,8 +1162,8 @@
    "stop": 0.7711299284724296,
    "risk": 0.02882992847242957,
    "hi": 0.7598,
-   "lo": 0.7372,
-   "last_t": 1797940800000,
+   "lo": 0.7355,
+   "last_t": 1797969600000,
    "risk_pct": 3.88,
    "risk_usdt": 38.84,
    "bias": "空",
@@ -1168,11 +1173,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 2,
-   "last_price": 0.7447,
+   "status": "closed",
+   "bars_held": 4,
+   "last_price": 0.7462,
    "unrealized_r": -0.083,
-   "locked_r": -1.0
+   "locked_r": -1.0,
+   "result": "停損",
+   "r_gross": -1.0,
+   "r": -1.051,
+   "closed_time": 1797983999999,
+   "exit_price": 0.7711299284724296
   },
   {
    "id": "ARBUSDT-1797912000000",
@@ -1186,8 +1196,8 @@
    "stop": 0.10678589257082108,
    "risk": 0.00568589257082108,
    "hi": 0.1043,
-   "lo": 0.0996,
-   "last_t": 1797940800000,
+   "lo": 0.0993,
+   "last_t": 1797969600000,
    "risk_pct": 5.62,
    "risk_usdt": 56.24,
    "bias": "空",
@@ -1197,11 +1207,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 2,
-   "last_price": 0.1008,
+   "status": "closed",
+   "bars_held": 4,
+   "last_price": 0.1011,
    "unrealized_r": 0.053,
-   "locked_r": -1.0
+   "locked_r": -1.0,
+   "result": "停損",
+   "r_gross": -1.0,
+   "r": -1.036,
+   "closed_time": 1797983999999,
+   "exit_price": 0.10678589257082108
   }
  ]
 }
