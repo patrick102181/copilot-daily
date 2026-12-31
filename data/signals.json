@@ -1231,7 +1231,7 @@
    "risk": 0.0018379838565615696,
    "hi": 0.0493,
    "lo": 0.04538,
-   "last_t": 1798646400000,
+   "last_t": 1798675200000,
    "risk_pct": 3.79,
    "risk_usdt": 37.92,
    "bias": "空",
@@ -1241,11 +1241,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 22,
-   "last_price": 0.04583,
+   "status": "closed",
+   "bars_held": 24,
+   "last_price": 0.04704,
    "unrealized_r": 1.436,
-   "locked_r": 0.22
+   "locked_r": 0.22,
+   "result": "移動停損出場",
+   "r_gross": 0.22,
+   "r": 0.167,
+   "closed_time": 1798689599999,
+   "exit_price": 0.04806604145368074
   },
   {
    "id": "ARBUSDT-1798329600000",
@@ -1260,7 +1265,7 @@
    "risk": 0.005476377745851421,
    "hi": 0.1057,
    "lo": 0.0933,
-   "last_t": 1798646400000,
+   "last_t": 1798675200000,
    "risk_pct": 5.27,
    "risk_usdt": 52.71,
    "bias": "空",
@@ -1270,11 +1275,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 22,
-   "last_price": 0.0946,
+   "status": "closed",
+   "bars_held": 24,
+   "last_price": 0.0977,
    "unrealized_r": 1.698,
-   "locked_r": 0.501
+   "locked_r": 0.501,
+   "result": "移動停損出場",
+   "r_gross": 0.501,
+   "r": 0.464,
+   "closed_time": 1798689599999,
+   "exit_price": 0.10115367357876724
   },
   {
    "id": "XRPUSDT-1798416000000",
@@ -1289,7 +1299,7 @@
    "risk": 0.02684359895156165,
    "hi": 0.7931,
    "lo": 0.7396,
-   "last_t": 1798646400000,
+   "last_t": 1798675200000,
    "risk_pct": 3.43,
    "risk_usdt": 34.29,
    "bias": "空",
@@ -1299,11 +1309,16 @@
     "初始停損＝進場 ＋ 2 倍 ATR",
     "出場：3 倍 ATR 移動停損，不設止盈，讓行情自己跑"
    ],
-   "status": "open",
-   "bars_held": 16,
-   "last_price": 0.7451,
+   "status": "closed",
+   "bars_held": 18,
+   "last_price": 0.7571,
    "unrealized_r": 1.404,
-   "locked_r": 0.32
+   "locked_r": 0.32,
+   "result": "移動停損出場",
+   "r_gross": 0.32,
+   "r": 0.261,
+   "closed_time": 1798689599999,
+   "exit_price": 0.7742168918913487
   }
  ]
 }
