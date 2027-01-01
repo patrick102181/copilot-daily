@@ -55,9 +55,9 @@
    "funding_r": -1.4
   },
   "2026": {
-   "n": 207,
-   "total_r": 30.0,
-   "win_rate": 25.6,
+   "n": 235,
+   "total_r": 30.52,
+   "win_rate": 26.4,
    "funding_r": -0.97
   }
  },
@@ -83,11 +83,11 @@
    "funding_r_avg": -0.037
   },
   "2023-07～現在": {
-   "n": 775,
+   "n": 803,
    "win_rate": 33.9,
-   "avg_r": 0.214,
-   "total_r": 165.62,
-   "profit_factor": 1.42,
+   "avg_r": 0.207,
+   "total_r": 166.14,
+   "profit_factor": 1.4,
    "max_dd_r": 52.17,
    "funding_r_total": -8.04,
    "funding_r_avg": -0.01
@@ -132,7 +132,7 @@
    }
   },
   "trades_with_funding": 1397,
-  "trades_total": 1659,
+  "trades_total": 1687,
   "avg_r": -0.022,
   "total_r": -31.14,
   "by_side_avg_r": {
@@ -140,38 +140,38 @@
    "short": -0.002
   },
   "stats_ex_funding": {
-   "n": 1659,
-   "win_rate": 37.7,
-   "avg_r": 0.297,
-   "total_r": 491.94,
-   "profit_factor": 1.63,
+   "n": 1687,
+   "win_rate": 37.6,
+   "avg_r": 0.292,
+   "total_r": 492.47,
+   "profit_factor": 1.62,
    "max_dd_r": 51.84
   }
  },
- "generated": 1796145887557,
+ "generated": 1798791594403,
  "period": [
   1502942400000,
-  1796140799999
+  1798790399999
  ],
  "bars": 21000,
  "stats": {
-  "n": 1659,
+  "n": 1687,
   "open": 0,
   "win_rate": 36.9,
-  "avg_r": 0.278,
-  "total_r": 460.81,
-  "avg_win_r": 2.048,
-  "avg_loss_r": -0.76,
-  "profit_factor": 1.58,
+  "avg_r": 0.273,
+  "total_r": 461.33,
+  "avg_win_r": 2.042,
+  "avg_loss_r": -0.759,
+  "profit_factor": 1.57,
   "max_dd_r": 52.17,
   "max_r": 26.05,
   "worst_losing_streak": 22,
-  "avg_hold_bars": 16.4,
+  "avg_hold_bars": 16.3,
   "by_setup": {
    "趨勢突破": {
-    "n": 1659,
+    "n": 1687,
     "win_rate": 36.9,
-    "avg_r": 0.278
+    "avg_r": 0.273
    }
   },
   "by_side": {
@@ -181,14 +181,14 @@
     "avg_r": 0.345
    },
    "short": {
-    "n": 838,
-    "win_rate": 36.9,
-    "avg_r": 0.212
+    "n": 866,
+    "win_rate": 36.7,
+    "avg_r": 0.206
    }
   },
   "by_result": {
-   "停損": 1013,
-   "移動停損出場": 646
+   "停損": 1032,
+   "移動停損出場": 655
   },
   "curve": [
    [
@@ -6826,29 +6826,141 @@
    [
     1796097599999,
     460.806
+   ],
+   [
+    1796327999999,
+    460.195
+   ],
+   [
+    1796327999999,
+    459.686
+   ],
+   [
+    1796342399999,
+    458.978
+   ],
+   [
+    1796457599999,
+    463.396
+   ],
+   [
+    1796558399999,
+    463.043
+   ],
+   [
+    1796572799999,
+    462.864
+   ],
+   [
+    1796572799999,
+    463.249
+   ],
+   [
+    1796572799999,
+    467.512
+   ],
+   [
+    1796572799999,
+    467.226
+   ],
+   [
+    1796615999999,
+    471.044
+   ],
+   [
+    1797148799999,
+    470.575
+   ],
+   [
+    1797235199999,
+    469.842
+   ],
+   [
+    1797350399999,
+    468.795
+   ],
+   [
+    1797350399999,
+    467.739
+   ],
+   [
+    1797479999999,
+    466.701
+   ],
+   [
+    1797508799999,
+    466.273
+   ],
+   [
+    1797508799999,
+    466.576
+   ],
+   [
+    1797508799999,
+    466.799
+   ],
+   [
+    1797508799999,
+    466.744
+   ],
+   [
+    1797983999999,
+    465.705
+   ],
+   [
+    1797983999999,
+    464.654
+   ],
+   [
+    1797983999999,
+    463.618
+   ],
+   [
+    1798631999999,
+    462.564
+   ],
+   [
+    1798675199999,
+    461.508
+   ],
+   [
+    1798689599999,
+    460.438
+   ],
+   [
+    1798689599999,
+    460.699
+   ],
+   [
+    1798689599999,
+    460.866
+   ],
+   [
+    1798689599999,
+    461.33
    ]
   ],
   "reliable": true
  },
  "per_symbol": {
   "BTCUSDT": {
-   "n": 284,
+   "n": 288,
    "open": 0,
-   "win_rate": 37.3,
-   "avg_r": 0.33,
-   "total_r": 93.65,
-   "avg_win_r": 2.191,
-   "avg_loss_r": -0.779,
-   "profit_factor": 1.68,
+   "win_rate": 37.2,
+   "avg_r": 0.328,
+   "total_r": 94.33,
+   "avg_win_r": 2.207,
+   "avg_loss_r": -0.783,
+   "profit_factor": 1.67,
    "max_dd_r": 11.55,
    "max_r": 11.06,
    "worst_losing_streak": 12,
-   "avg_hold_bars": 17.0,
+   "avg_hold_bars": 16.9,
    "by_setup": {
     "趨勢突破": {
-     "n": 284,
-     "win_rate": 37.3,
-     "avg_r": 0.33
+     "n": 288,
+     "win_rate": 37.2,
+     "avg_r": 0.328
     }
    },
    "by_side": {
@@ -6858,42 +6970,42 @@
      "avg_r": 0.381
     },
     "short": {
-     "n": 123,
-     "win_rate": 35.0,
-     "avg_r": 0.263
+     "n": 127,
+     "win_rate": 34.6,
+     "avg_r": 0.26
     }
    },
    "by_result": {
-    "停損": 169,
-    "移動停損出場": 115
+    "停損": 172,
+    "移動停損出場": 116
    },
    "reliable": true
   },
   "ETHUSDT": {
-   "n": 307,
+   "n": 311,
    "open": 0,
-   "win_rate": 35.2,
-   "avg_r": 0.403,
-   "total_r": 123.64,
+   "win_rate": 34.7,
+   "avg_r": 0.39,
+   "total_r": 121.38,
    "avg_win_r": 2.576,
-   "avg_loss_r": -0.777,
-   "profit_factor": 1.8,
+   "avg_loss_r": -0.772,
+   "profit_factor": 1.77,
    "max_dd_r": 14.32,
    "max_r": 26.05,
    "worst_losing_streak": 12,
-   "avg_hold_bars": 17.2,
+   "avg_hold_bars": 17.1,
    "by_setup": {
     "趨勢突破": {
-     "n": 307,
-     "win_rate": 35.2,
-     "avg_r": 0.403
+     "n": 311,
+     "win_rate": 34.7,
+     "avg_r": 0.39
     }
    },
    "by_side": {
     "short": {
-     "n": 139,
-     "win_rate": 37.4,
-     "avg_r": 0.34
+     "n": 143,
+     "win_rate": 36.4,
+     "avg_r": 0.315
     },
     "long": {
      "n": 168,
@@ -6902,36 +7014,36 @@
     }
    },
    "by_result": {
-    "停損": 193,
+    "停損": 197,
     "移動停損出場": 114
    },
    "reliable": true
   },
   "SOLUSDT": {
-   "n": 197,
+   "n": 201,
    "open": 0,
-   "win_rate": 35.5,
-   "avg_r": 0.191,
-   "total_r": 37.69,
-   "avg_win_r": 1.875,
+   "win_rate": 35.8,
+   "avg_r": 0.183,
+   "total_r": 36.82,
+   "avg_win_r": 1.833,
    "avg_loss_r": -0.737,
-   "profit_factor": 1.4,
+   "profit_factor": 1.39,
    "max_dd_r": 14.37,
    "max_r": 17.26,
    "worst_losing_streak": 10,
    "avg_hold_bars": 17.2,
    "by_setup": {
     "趨勢突破": {
-     "n": 197,
-     "win_rate": 35.5,
-     "avg_r": 0.191
+     "n": 201,
+     "win_rate": 35.8,
+     "avg_r": 0.183
     }
    },
    "by_side": {
     "short": {
-     "n": 102,
-     "win_rate": 35.3,
-     "avg_r": 0.073
+     "n": 106,
+     "win_rate": 35.8,
+     "avg_r": 0.062
     },
     "long": {
      "n": 95,
@@ -6940,19 +7052,19 @@
     }
    },
    "by_result": {
-    "停損": 122,
-    "移動停損出場": 75
+    "停損": 124,
+    "移動停損出場": 77
    },
    "reliable": true
   },
   "BNBUSDT": {
-   "n": 281,
+   "n": 284,
    "open": 0,
-   "win_rate": 40.6,
-   "avg_r": 0.436,
-   "total_r": 122.56,
-   "avg_win_r": 2.169,
-   "avg_loss_r": -0.747,
+   "win_rate": 40.5,
+   "avg_r": 0.439,
+   "total_r": 124.7,
+   "avg_win_r": 2.187,
+   "avg_loss_r": -0.75,
    "profit_factor": 1.98,
    "max_dd_r": 12.74,
    "max_r": 19.45,
@@ -6960,9 +7072,9 @@
    "avg_hold_bars": 17.8,
    "by_setup": {
     "趨勢突破": {
-     "n": 281,
-     "win_rate": 40.6,
-     "avg_r": 0.436
+     "n": 284,
+     "win_rate": 40.5,
+     "avg_r": 0.439
     }
    },
    "by_side": {
@@ -6972,42 +7084,42 @@
      "avg_r": 0.431
     },
     "short": {
-     "n": 117,
-     "win_rate": 39.3,
-     "avg_r": 0.443
+     "n": 120,
+     "win_rate": 39.2,
+     "avg_r": 0.45
     }
    },
    "by_result": {
-    "停損": 160,
-    "移動停損出場": 121
+    "停損": 162,
+    "移動停損出場": 122
    },
    "reliable": true
   },
   "XRPUSDT": {
-   "n": 256,
+   "n": 260,
    "open": 0,
-   "win_rate": 32.4,
-   "avg_r": 0.031,
-   "total_r": 7.92,
-   "avg_win_r": 1.678,
-   "avg_loss_r": -0.759,
-   "profit_factor": 1.06,
+   "win_rate": 33.1,
+   "avg_r": 0.045,
+   "total_r": 11.77,
+   "avg_win_r": 1.676,
+   "avg_loss_r": -0.761,
+   "profit_factor": 1.09,
    "max_dd_r": 22.19,
    "max_r": 10.12,
    "worst_losing_streak": 10,
-   "avg_hold_bars": 13.9,
+   "avg_hold_bars": 14.0,
    "by_setup": {
     "趨勢突破": {
-     "n": 256,
-     "win_rate": 32.4,
-     "avg_r": 0.031
+     "n": 260,
+     "win_rate": 33.1,
+     "avg_r": 0.045
     }
    },
    "by_side": {
     "short": {
-     "n": 156,
-     "win_rate": 31.4,
-     "avg_r": -0.008
+     "n": 160,
+     "win_rate": 32.5,
+     "avg_r": 0.016
     },
     "long": {
      "n": 100,
@@ -7016,36 +7128,36 @@
     }
    },
    "by_result": {
-    "停損": 170,
-    "移動停損出場": 86
+    "停損": 171,
+    "移動停損出場": 89
    },
    "reliable": true
   },
   "DOGEUSDT": {
-   "n": 218,
+   "n": 223,
    "open": 0,
-   "win_rate": 37.6,
-   "avg_r": 0.175,
-   "total_r": 38.21,
-   "avg_win_r": 1.678,
-   "avg_loss_r": -0.731,
-   "profit_factor": 1.38,
+   "win_rate": 37.2,
+   "avg_r": 0.165,
+   "total_r": 36.86,
+   "avg_win_r": 1.66,
+   "avg_loss_r": -0.721,
+   "profit_factor": 1.37,
    "max_dd_r": 14.32,
    "max_r": 10.06,
    "worst_losing_streak": 10,
    "avg_hold_bars": 13.9,
    "by_setup": {
     "趨勢突破": {
-     "n": 218,
-     "win_rate": 37.6,
-     "avg_r": 0.175
+     "n": 223,
+     "win_rate": 37.2,
+     "avg_r": 0.165
     }
    },
    "by_side": {
     "short": {
-     "n": 124,
-     "win_rate": 40.3,
-     "avg_r": 0.072
+     "n": 129,
+     "win_rate": 39.5,
+     "avg_r": 0.059
     },
     "long": {
      "n": 94,
@@ -7054,36 +7166,36 @@
     }
    },
    "by_result": {
-    "停損": 133,
-    "移動停損出場": 85
+    "停損": 137,
+    "移動停損出場": 86
    },
    "reliable": true
   },
   "ARBUSDT": {
-   "n": 116,
+   "n": 120,
    "open": 0,
-   "win_rate": 43.1,
-   "avg_r": 0.32,
-   "total_r": 37.13,
-   "avg_win_r": 1.797,
-   "avg_loss_r": -0.799,
-   "profit_factor": 1.7,
+   "win_rate": 42.5,
+   "avg_r": 0.296,
+   "total_r": 35.47,
+   "avg_win_r": 1.771,
+   "avg_loss_r": -0.795,
+   "profit_factor": 1.65,
    "max_dd_r": 5.2,
    "max_r": 5.99,
    "worst_losing_streak": 7,
-   "avg_hold_bars": 17.9,
+   "avg_hold_bars": 17.8,
    "by_setup": {
     "趨勢突破": {
-     "n": 116,
-     "win_rate": 43.1,
-     "avg_r": 0.32
+     "n": 120,
+     "win_rate": 42.5,
+     "avg_r": 0.296
     }
    },
    "by_side": {
     "short": {
-     "n": 77,
-     "win_rate": 42.9,
-     "avg_r": 0.4
+     "n": 81,
+     "win_rate": 42.0,
+     "avg_r": 0.36
     },
     "long": {
      "n": 39,
@@ -7092,8 +7204,8 @@
     }
    },
    "by_result": {
-    "停損": 66,
-    "移動停損出場": 50
+    "停損": 69,
+    "移動停損出場": 51
    },
    "reliable": true
   }
@@ -7113,398 +7225,6 @@
  },
  "fee_pct_round_trip": 0.2,
  "recent_trades": [
-  {
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1774612799999,
-   "entry": 83.39,
-   "sl": 87.07750548839819,
-   "exit_price": 83.60484277492972,
-   "result": "停損",
-   "r": -0.149,
-   "r_funding": -0.046,
-   "closed_time": 1774843199999,
-   "bars_held": 16
-  },
-  {
-   "symbol": "BNBUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1774612799999,
-   "entry": 611.07,
-   "sl": 628.1077873027248,
-   "exit_price": 616.8957417912983,
-   "result": "停損",
-   "r": -0.415,
-   "r_funding": -0.001,
-   "closed_time": 1774843199999,
-   "bars_held": 16
-  },
-  {
-   "symbol": "XRPUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1774540799999,
-   "entry": 1.3604,
-   "sl": 1.4088776122400144,
-   "exit_price": 1.3530290745342508,
-   "result": "移動停損出場",
-   "r": 0.071,
-   "r_funding": -0.025,
-   "closed_time": 1774843199999,
-   "bars_held": 21
-  },
-  {
-   "symbol": "ARBUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1774612799999,
-   "entry": 0.091,
-   "sl": 0.09519879076862658,
-   "exit_price": 0.09106367424295839,
-   "result": "停損",
-   "r": -0.074,
-   "r_funding": -0.015,
-   "closed_time": 1774843199999,
-   "bars_held": 16
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1774612799999,
-   "entry": 66702.78,
-   "sl": 68960.32396194752,
-   "exit_price": 67602.4672514582,
-   "result": "停損",
-   "r": -0.465,
-   "r_funding": -0.007,
-   "closed_time": 1774857599999,
-   "bars_held": 17
-  },
-  {
-   "symbol": "BNBUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1775102399999,
-   "entry": 592.06,
-   "sl": 609.0757070932232,
-   "exit_price": 590.2303027616015,
-   "result": "移動停損出場",
-   "r": 0.038,
-   "r_funding": 0.0,
-   "closed_time": 1775289599999,
-   "bars_held": 13
-  },
-  {
-   "symbol": "XRPUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1775131199999,
-   "entry": 1.3002,
-   "sl": 1.3437925195104756,
-   "exit_price": 1.323608376712657,
-   "result": "停損",
-   "r": -0.622,
-   "r_funding": -0.025,
-   "closed_time": 1775433599999,
-   "bars_held": 21
-  },
-  {
-   "symbol": "BNBUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1775966399999,
-   "entry": 595.5,
-   "sl": 609.3751637119874,
-   "exit_price": 606.6927464297911,
-   "result": "停損",
-   "r": -0.893,
-   "r_funding": 0.0,
-   "closed_time": 1776110399999,
-   "bars_held": 10
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1776441599999,
-   "entry": 2441.96,
-   "sl": 2355.405549632529,
-   "exit_price": 2355.405549632529,
-   "result": "停損",
-   "r": -1.056,
-   "r_funding": 0.0,
-   "closed_time": 1776513599999,
-   "bars_held": 5
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1776441599999,
-   "entry": 77785.02,
-   "sl": 75626.95628650197,
-   "exit_price": 75626.95628650197,
-   "result": "停損",
-   "r": -1.061,
-   "r_funding": 0.011,
-   "closed_time": 1776542399999,
-   "bars_held": 7
-  },
-  {
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1776643199999,
-   "entry": 83.47,
-   "sl": 86.4965916560565,
-   "exit_price": 86.4965916560565,
-   "result": "停損",
-   "r": -1.053,
-   "r_funding": 0.002,
-   "closed_time": 1776787199999,
-   "bars_held": 10
-  },
-  {
-   "symbol": "ARBUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1776887999999,
-   "entry": 0.1309,
-   "sl": 0.12387205711995578,
-   "exit_price": 0.12387205711995578,
-   "result": "停損",
-   "r": -1.039,
-   "r_funding": -0.002,
-   "closed_time": 1776931199999,
-   "bars_held": 3
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1776844799999,
-   "entry": 2389.97,
-   "sl": 2308.510226528375,
-   "exit_price": 2311.8174152569027,
-   "result": "停損",
-   "r": -1.026,
-   "r_funding": -0.008,
-   "closed_time": 1776945599999,
-   "bars_held": 7
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1776830399999,
-   "entry": 77521.48,
-   "sl": 75405.18738339376,
-   "exit_price": 77386.61842191828,
-   "result": "停損",
-   "r": -0.121,
-   "r_funding": 0.016,
-   "closed_time": 1777190399999,
-   "bars_held": 25
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777262399999,
-   "entry": 79105.49,
-   "sl": 77673.81218853511,
-   "exit_price": 77673.81218853511,
-   "result": "停損",
-   "r": -1.111,
-   "r_funding": 0.0,
-   "closed_time": 1777276799999,
-   "bars_held": 1
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777233599999,
-   "entry": 2367.4,
-   "sl": 2318.4992865464706,
-   "exit_price": 2325.2260160180117,
-   "result": "停損",
-   "r": -0.956,
-   "r_funding": 0.003,
-   "closed_time": 1777276799999,
-   "bars_held": 3
-  },
-  {
-   "symbol": "SOLUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1777305599999,
-   "entry": 84.17,
-   "sl": 86.39610503434837,
-   "exit_price": 84.45145437309075,
-   "result": "停損",
-   "r": -0.205,
-   "r_funding": -0.003,
-   "closed_time": 1777651199999,
-   "bars_held": 24
-  },
-  {
-   "symbol": "BNBUSDT",
-   "side": "short",
-   "setup": "趨勢突破",
-   "time": 1777478399999,
-   "entry": 616.51,
-   "sl": 626.6768783606349,
-   "exit_price": 620.8974752522139,
-   "result": "停損",
-   "r": -0.542,
-   "r_funding": 0.011,
-   "closed_time": 1777852799999,
-   "bars_held": 26
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777651199999,
-   "entry": 78445.89,
-   "sl": 76833.0967824436,
-   "exit_price": 78390.61581668792,
-   "result": "停損",
-   "r": -0.129,
-   "r_funding": 0.003,
-   "closed_time": 1777895999999,
-   "bars_held": 17
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777867199999,
-   "entry": 2385.12,
-   "sl": 2330.1838962822953,
-   "exit_price": 2330.1838962822953,
-   "result": "停損",
-   "r": -1.091,
-   "r_funding": -0.004,
-   "closed_time": 1777895999999,
-   "bars_held": 2
-  },
-  {
-   "symbol": "DOGEUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777867199999,
-   "entry": 0.11296,
-   "sl": 0.10898427100480852,
-   "exit_price": 0.10898427100480852,
-   "result": "停損",
-   "r": -1.059,
-   "r_funding": -0.002,
-   "closed_time": 1777895999999,
-   "bars_held": 2
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778068799999,
-   "entry": 2410.47,
-   "sl": 2346.4449673054487,
-   "exit_price": 2346.4449673054487,
-   "result": "停損",
-   "r": -1.073,
-   "r_funding": 0.002,
-   "closed_time": 1778097599999,
-   "bars_held": 2
-  },
-  {
-   "symbol": "DOGEUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778025599999,
-   "entry": 0.11484,
-   "sl": 0.11069686742704161,
-   "exit_price": 0.11101632164934973,
-   "result": "停損",
-   "r": -0.979,
-   "r_funding": -0.001,
-   "closed_time": 1778126399999,
-   "bars_held": 7
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1777953599999,
-   "entry": 80893.08,
-   "sl": 79031.12728304614,
-   "exit_price": 80176.13634224502,
-   "result": "停損",
-   "r": -0.454,
-   "r_funding": 0.018,
-   "closed_time": 1778169599999,
-   "bars_held": 15
-  },
-  {
-   "symbol": "BTCUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778457599999,
-   "entry": 82210.07,
-   "sl": 80803.93114714597,
-   "exit_price": 80803.93114714597,
-   "result": "停損",
-   "r": -1.12,
-   "r_funding": -0.003,
-   "closed_time": 1778471999999,
-   "bars_held": 1
-  },
-  {
-   "symbol": "ETHUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778428799999,
-   "entry": 2347.56,
-   "sl": 2302.4262202573263,
-   "exit_price": 2306.1000579532897,
-   "result": "停損",
-   "r": -1.035,
-   "r_funding": -0.012,
-   "closed_time": 1778558399999,
-   "bars_held": 9
-  },
-  {
-   "symbol": "ARBUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778068799999,
-   "entry": 0.125,
-   "sl": 0.11953604191437617,
-   "exit_price": 0.13773628416845735,
-   "result": "移動停損出場",
-   "r": 2.259,
-   "r_funding": -0.026,
-   "closed_time": 1778587199999,
-   "bars_held": 36
-  },
-  {
-   "symbol": "BNBUSDT",
-   "side": "long",
-   "setup": "趨勢突破",
-   "time": 1778543999999,
-   "entry": 670.6,
-   "sl": 655.6125039668893,
-   "exit_price": 655.6125039668893,
-   "result": "停損",
-   "r": -1.092,
-   "r_funding": -0.003,
-   "closed_time": 1778601599999,
-   "bars_held": 4
-  },
   {
    "symbol": "DOGEUSDT",
    "side": "long",
@@ -9212,6 +8932,398 @@
    "r_funding": null,
    "closed_time": 1796097599999,
    "bars_held": 10
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 1577.72,
+   "sl": 1650.8307684176575,
+   "exit_price": 1619.2626009891642,
+   "result": "停損",
+   "r": -0.611,
+   "r_funding": null,
+   "closed_time": 1796327999999,
+   "bars_held": 3
+  },
+  {
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 67.07,
+   "sl": 70.44343416590844,
+   "exit_price": 68.65344674009077,
+   "result": "停損",
+   "r": -0.509,
+   "r_funding": null,
+   "closed_time": 1796327999999,
+   "bars_held": 3
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 0.05565,
+   "sl": 0.05818463593059055,
+   "exit_price": 0.05733229698165665,
+   "result": "停損",
+   "r": -0.708,
+   "r_funding": null,
+   "closed_time": 1796342399999,
+   "bars_held": 4
+  },
+  {
+   "symbol": "XRPUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 0.8995,
+   "sl": 0.9333461077578269,
+   "exit_price": 0.7481854755167459,
+   "result": "移動停損出場",
+   "r": 4.418,
+   "r_funding": null,
+   "closed_time": 1796457599999,
+   "bars_held": 12
+  },
+  {
+   "symbol": "ARBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796428799999,
+   "entry": 0.1041,
+   "sl": 0.11708497082188435,
+   "exit_price": 0.10847504522079172,
+   "result": "停損",
+   "r": -0.353,
+   "r_funding": null,
+   "closed_time": 1796558399999,
+   "bars_held": 9
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796428799999,
+   "entry": 1414.43,
+   "sl": 1543.1984706659578,
+   "exit_price": 1434.6287961839919,
+   "result": "停損",
+   "r": -0.179,
+   "r_funding": null,
+   "closed_time": 1796572799999,
+   "bars_held": 10
+  },
+  {
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796414399999,
+   "entry": 62.13,
+   "sl": 66.86557033147722,
+   "exit_price": 60.18253335389021,
+   "result": "移動停損出場",
+   "r": 0.385,
+   "r_funding": null,
+   "closed_time": 1796572799999,
+   "bars_held": 11
+  },
+  {
+   "symbol": "BNBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 536.02,
+   "sl": 555.0542771772363,
+   "exit_price": 453.8085611095652,
+   "result": "移動停損出場",
+   "r": 4.263,
+   "r_funding": null,
+   "closed_time": 1796572799999,
+   "bars_held": 20
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796428799999,
+   "entry": 0.04704,
+   "sl": 0.05186684268134452,
+   "exit_price": 0.0483265292609054,
+   "result": "停損",
+   "r": -0.286,
+   "r_funding": null,
+   "closed_time": 1796572799999,
+   "bars_held": 10
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796284799999,
+   "entry": 56173.55,
+   "sl": 58513.415902214234,
+   "exit_price": 47128.401973403204,
+   "result": "移動停損出場",
+   "r": 3.818,
+   "r_funding": null,
+   "closed_time": 1796615999999,
+   "bars_held": 23
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796918399999,
+   "entry": 0.04761,
+   "sl": 0.05052573852799856,
+   "exit_price": 0.04888175023392825,
+   "result": "停損",
+   "r": -0.469,
+   "r_funding": null,
+   "closed_time": 1797148799999,
+   "bars_held": 16
+  },
+  {
+   "symbol": "ARBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796947199999,
+   "entry": 0.0971,
+   "sl": 0.1048992262628033,
+   "exit_price": 0.10262030521646236,
+   "result": "停損",
+   "r": -0.733,
+   "r_funding": null,
+   "closed_time": 1797235199999,
+   "bars_held": 20
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797321599999,
+   "entry": 44134.03,
+   "sl": 46028.82502941475,
+   "exit_price": 46028.82502941475,
+   "result": "停損",
+   "r": -1.047,
+   "r_funding": null,
+   "closed_time": 1797350399999,
+   "bars_held": 2
+  },
+  {
+   "symbol": "BNBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797321599999,
+   "entry": 420.77,
+   "sl": 435.6921118961646,
+   "exit_price": 435.6921118961646,
+   "result": "停損",
+   "r": -1.056,
+   "r_funding": null,
+   "closed_time": 1797350399999,
+   "bars_held": 2
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797436799999,
+   "entry": 42846.71,
+   "sl": 45113.55641658136,
+   "exit_price": 45113.55641658136,
+   "result": "停損",
+   "r": -1.038,
+   "r_funding": null,
+   "closed_time": 1797479999999,
+   "bars_held": 3
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797292799999,
+   "entry": 1384.6,
+   "sl": 1448.7340112296172,
+   "exit_price": 1409.2599734655532,
+   "result": "停損",
+   "r": -0.428,
+   "r_funding": null,
+   "closed_time": 1797508799999,
+   "bars_held": 15
+  },
+  {
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1796947199999,
+   "entry": 57.99,
+   "sl": 61.47035560604806,
+   "exit_price": 56.8185833132888,
+   "result": "移動停損出場",
+   "r": 0.303,
+   "r_funding": null,
+   "closed_time": 1797508799999,
+   "bars_held": 39
+  },
+  {
+   "symbol": "XRPUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797004799999,
+   "entry": 0.7705,
+   "sl": 0.8090008725568879,
+   "exit_price": 0.76036884059437,
+   "result": "移動停損出場",
+   "r": 0.223,
+   "r_funding": null,
+   "closed_time": 1797508799999,
+   "bars_held": 35
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797292799999,
+   "entry": 0.0458,
+   "sl": 0.047703641877357664,
+   "exit_price": 0.045813210875632254,
+   "result": "停損",
+   "r": -0.055,
+   "r_funding": null,
+   "closed_time": 1797508799999,
+   "bars_held": 15
+  },
+  {
+   "symbol": "ETHUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797926399999,
+   "entry": 1452.9,
+   "sl": 1527.228493770063,
+   "exit_price": 1527.228493770063,
+   "result": "停損",
+   "r": -1.039,
+   "r_funding": null,
+   "closed_time": 1797983999999,
+   "bars_held": 4
+  },
+  {
+   "symbol": "XRPUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797926399999,
+   "entry": 0.7423,
+   "sl": 0.7711299284724326,
+   "exit_price": 0.7711299284724326,
+   "result": "停損",
+   "r": -1.051,
+   "r_funding": null,
+   "closed_time": 1797983999999,
+   "bars_held": 4
+  },
+  {
+   "symbol": "ARBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1797926399999,
+   "entry": 0.1011,
+   "sl": 0.10678589257082186,
+   "exit_price": 0.10678589257082186,
+   "result": "停損",
+   "r": -1.036,
+   "r_funding": null,
+   "closed_time": 1797983999999,
+   "bars_held": 4
+  },
+  {
+   "symbol": "SOLUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798444799999,
+   "entry": 58.5,
+   "sl": 60.679751927800524,
+   "exit_price": 60.679751927800524,
+   "result": "停損",
+   "r": -1.054,
+   "r_funding": null,
+   "closed_time": 1798631999999,
+   "bars_held": 13
+  },
+  {
+   "symbol": "BTCUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798444799999,
+   "entry": 48008.42,
+   "sl": 49708.84931322914,
+   "exit_price": 49708.84931322914,
+   "result": "停損",
+   "r": -1.056,
+   "r_funding": null,
+   "closed_time": 1798675199999,
+   "bars_held": 16
+  },
+  {
+   "symbol": "BNBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798444799999,
+   "entry": 453.9,
+   "sl": 466.8725013325343,
+   "exit_price": 466.8725013325343,
+   "result": "停損",
+   "r": -1.07,
+   "r_funding": null,
+   "closed_time": 1798689599999,
+   "bars_held": 17
+  },
+  {
+   "symbol": "XRPUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798430399999,
+   "entry": 0.7828,
+   "sl": 0.8096435989515626,
+   "exit_price": 0.7742168918913495,
+   "result": "移動停損出場",
+   "r": 0.261,
+   "r_funding": null,
+   "closed_time": 1798689599999,
+   "bars_held": 18
+  },
+  {
+   "symbol": "DOGEUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798343999999,
+   "entry": 0.04847,
+   "sl": 0.05030798385656159,
+   "exit_price": 0.048066041453680874,
+   "result": "移動停損出場",
+   "r": 0.167,
+   "r_funding": null,
+   "closed_time": 1798689599999,
+   "bars_held": 24
+  },
+  {
+   "symbol": "ARBUSDT",
+   "side": "short",
+   "setup": "趨勢突破",
+   "time": 1798343999999,
+   "entry": 0.1039,
+   "sl": 0.10937637774585164,
+   "exit_price": 0.10115367357876781,
+   "result": "移動停損出場",
+   "r": 0.464,
+   "r_funding": null,
+   "closed_time": 1798689599999,
+   "bars_held": 24
   }
  ]
 }
